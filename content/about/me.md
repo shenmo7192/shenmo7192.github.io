@@ -9,7 +9,7 @@ draft: false
   <div class="links-content"> 
      <div class="link-navigation"> 
       <div class="card"> 
-	 <img class="ava" src="https://portrait.gitee.com/uploads/avatars/namespace/2086/6258778_deepin-community-store_1593773537.png" /> 
+	 <img class="ava" src="https://foruda.gitee.com/avatar/1758374023182638862/6258778_spark-store-project_1758374023.png" /> 
        <div class="card-header"> 
         <div> 
          <a href="https://gitee.com/spark-store-project/spark-store">星火应用商店</a> 
@@ -29,10 +29,10 @@ bilibili:
 <div class="links-content"> 
      <div class="link-navigation"> 
       <div class="card"> 
-	 <img class="ava" src="https://s1.ax1x.com/2022/05/18/Oos0TU.jpg" /> 
-       <div class="card-header"> 
-        <div> 
-         <a href="https://space.bilibili.com/151990660">神末shenmo</a> 
+	 <img class="ava" src="https://i1.hdslb.com/bfs/face/efa33a8fbf08759e92aebcbd52ce8e45695cc8bb.jpg" /> 
+	  <div class="card-header"> 
+	   <div> 
+	    <a href="https://space.bilibili.com/151990660">Erotica埃洛提卡</a> 
         </div> 
         <div class="info">
          风说，可以飞了
