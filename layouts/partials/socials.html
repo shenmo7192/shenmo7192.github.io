@@ -1,258 +1,117 @@
-<nav class="ui secondary menu dream-menu dream-socials">
-  {{ if .Site.Params.rss }}
-  <a class="item" href="{{ "index.xml" | relLangURL }}">
-    <i class="{{ .IconSize }} rss square icon" title="RSS"></i>
-  </a>
-  {{ end }}
+{{/* 社交链接：下拉列表 */}}
+<details class="dream-link-dropdown">
+  <summary class="ui medium header">
+    <span>{{ i18n "socialLinks" }}</span>
+    <i class="chevron down icon"></i>
+  </summary>
 
-  {{ if .Site.Params.email }}
-  <a class="item" href="mailto:{{ .Site.Params.email }}">
-    <i class="{{ .IconSize }} mail icon" title="Email"></i>
-  </a>
-  {{ end }}
+  <ul class="dream-link-list dream-social-list">
+    {{ if .Site.Params.rss }}
+    <li>
+      <a href="{{ "index.xml" | relLangURL }}">
+        <span class="dream-link-icon"><i class="rss square icon"></i></span>
+        <span>RSS</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if .Site.Params.twitter }}
-  <a class="item" href="https://twitter.com/{{ .Site.Params.twitter }}" target="_blank">
-    <i class="{{ .IconSize }} twitter icon" title="Twitter"></i>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.email }}
+    <li>
+      <a href="mailto:{{ .Site.Params.email }}">
+        <span class="dream-link-icon"><i class="mail icon"></i></span>
+        <span>邮箱</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if .Site.Params.facebook }}
-  <a class="item" href="https://facebook.com/{{ .Site.Params.facebook }}" target="_blank">
-    <i class="{{ .IconSize }} facebook icon" title="Facebook"></i>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.twitter }}
+    <li>
+      <a href="https://twitter.com/{{ .Site.Params.twitter }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><i class="twitter icon"></i></span>
+        <span>Twitter</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if .Site.Params.instagram }}
-  <a class="item" href="https://instagram.com/{{ .Site.Params.instagram }}" target="_blank">
-    <i class="{{ .IconSize }} instagram icon" title="Instagram"></i>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.facebook }}
+    <li>
+      <a href="https://facebook.com/{{ .Site.Params.facebook }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><i class="facebook icon"></i></span>
+        <span>Facebook</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if .Site.Params.mastodon }}
-  <a class="item" href="{{ .Site.Params.mastodon }}" target="_blank">
-    <i class="{{ .IconSize }} icon-mastodon icon" title="Mastodon"></i>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.instagram }}
+    <li>
+      <a href="https://instagram.com/{{ .Site.Params.instagram }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><i class="instagram icon"></i></span>
+        <span>Instagram</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if .Site.Params.linkedin }}
-  <a class="item" href="https://www.linkedin.com/in/{{ .Site.Params.linkedin }}" target="_blank">
-    <i class="{{ .IconSize }} linkedin icon" title="Linkedin"></i>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.mastodon }}
+    <li>
+      <a href="{{ .Site.Params.mastodon }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><i class="icon-mastodon icon"></i></span>
+        <span>Mastodon</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if .Site.Params.gitee }}
-  <a class="item" href="https://gitee.com/{{ .Site.Params.github }}" target="_blank">
- <svg  width="1.5rem" height="1.5rem" xmlns="http://www.w3.org/2000/svg" name="zi_tmGitee" viewBox="0 0 2000 2000"><path d="M898 1992q183 0 344-69.5t283-191.5q122-122 191.5-283t69.5-344q0-183-69.5-344T1525 477q-122-122-283-191.5T898 216q-184 0-345 69.5T270 477Q148 599 78.5 760T9 1104q0 183 69.5 344T270 1731q122 122 283 191.5t345 69.5zm199-400H448q-17 0-30.5-14t-13.5-30V932q0-89 43.5-163.5T565 649q74-45 166-45h616q17 0 30.5 14t13.5 31v111q0 16-13.5 30t-30.5 14H731q-54 0-93.5 39.5T598 937v422q0 17 14 30.5t30 13.5h416q55 0 94.5-39.5t39.5-93.5v-22q0-17-14-30.5t-31-13.5H842q-17 0-30.5-14t-13.5-31v-111q0-16 13.5-30t30.5-14h505q17 0 30.5 14t13.5 30v250q0 121-86.5 207.5T1097 1592z"/></svg>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.linkedin }}
+    <li>
+      <a href="https://www.linkedin.com/in/{{ .Site.Params.linkedin }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><i class="linkedin icon"></i></span>
+        <span>LinkedIn</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if .Site.Params.github }}
-  <a class="item" href="https://github.com/{{ .Site.Params.github }}" target="_blank">
-    <i class="{{ .IconSize }} github icon" title="GitHub"></i>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.gitee }}
+    <li>
+      <a href="https://gitee.com/{{ .Site.Params.gitee }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><svg  width="1.5rem" height="1.5rem" xmlns="http://www.w3.org/2000/svg" name="zi_tmGitee" viewBox="0 0 2000 2000"><path d="M898 1992q183 0 344-69.5t283-191.5q122-122 191.5-283t69.5-344q0-183-69.5-344T1525 477q-122-122-283-191.5T898 216q-184 0-345 69.5T270 477Q148 599 78.5 760T9 1104q0 183 69.5 344T270 1731q122 122 283 191.5t345 69.5zm199-400H448q-17 0-30.5-14t-13.5-30V932q0-89 43.5-163.5T565 649q74-45 166-45h616q17 0 30.5 14t13.5 31v111q0 16-13.5 30t-30.5 14H731q-54 0-93.5 39.5T598 937v422q0 17 14 30.5t30 13.5h416q55 0 94.5-39.5t39.5-93.5v-22q0-17-14-30.5t-31-13.5H842q-17 0-30.5-14t-13.5-31v-111q0-16 13.5-30t30.5-14h505q17 0 30.5 14t13.5 30v250q0 121-86.5 207.5T1097 1592z"/></svg></span>
+        <span>Gitee</span>
+      </a>
+    </li>
+    {{ end }}
 
-  <a class="item" href="https://vrchat.com/home/user/usr_281228db-879a-4199-a953-463c1124cc6c" target="_blank">
-    <svg width="1.5rem" height="1.5rem" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="VRChat"><path d="M22.732 6.767H1.268A1.27 1.27 0 0 0 0 8.035v5.296c0 .7.57 1.268 1.268 1.268h18.594l1.725 2.22c.215.275.443.415.68.415.153 0 .296-.06.403-.167.128-.129.193-.308.193-.536l-.002-1.939A1.27 1.27 0 0 0 24 13.331V8.035c0-.7-.569-1.269-1.268-1.269Zm.8 6.564a.8.8 0 0 1-.8.801h-.34v.031l.004 2.371c0 .155-.05.233-.129.233s-.19-.079-.31-.235l-1.866-2.4H1.268a.8.8 0 0 1-.8-.8V8.064a.8.8 0 0 1 .8-.8h21.464a.8.8 0 0 1 .8.8v5.266ZM4.444 8.573c-.127 0-.225.041-.254.15l-.877 3.129-.883-3.128c-.03-.11-.127-.15-.254-.15-.202 0-.473.126-.473.311 0 .012.005.035.011.058l1.114 3.63c.058.173.265.254.485.254s.433-.08.484-.254l1.109-3.63c.005-.023.011-.04.011-.058 0-.179-.27-.312-.473-.312Zm2.925 2.36c.433-.132.757-.49.757-1.153 0-.918-.612-1.207-1.368-1.207H5.614a.234.234 0 0 0-.242.231v3.752c0 .156.184.237.374.237s.376-.081.376-.237V11.05h.484l.82 1.593c.058.115.156.179.26.179.219 0 .467-.203.467-.393a.155.155 0 0 0-.028-.092l-.756-1.403Zm-.61-.473h-.636V9.231h.635c.375 0 .618.162.618.618s-.242.612-.618.612Zm10.056.826h1.004l-.502-1.772-.502 1.772Zm4.684-3.095H9.366a.8.8 0 0 0-.8.8v3.383a.8.8 0 0 0 .8.8h12.132a.8.8 0 0 0 .8-.8V8.992a.8.8 0 0 0-.8-.801Zm-10.946 3.977c.525 0 .571-.374.589-.617.011-.179.173-.236.369-.236.26 0 .38.075.38.369 0 .698-.57 1.142-1.379 1.142-.727 0-1.327-.357-1.327-1.322v-1.61c0-.963.606-1.322 1.333-1.322.802 0 1.374.427 1.374 1.097 0 .3-.121.37-.375.37-.214 0-.37-.064-.375-.238-.012-.178-.052-.57-.6-.57-.387 0-.606.213-.606.663v1.61c0 .45.219.664.617.664Zm4.703.388c0 .156-.19.237-.375.237s-.375-.081-.375-.237V10.9h-1.299v1.656c0 .156-.19.237-.375.237s-.375-.081-.375-.237V8.804c0-.161.185-.23.375-.23s.375.069.375.23v1.507h1.299V8.804c0-.161.185-.23.375-.23s.375.069.375.23v3.752Zm3.198.236c-.127 0-.225-.04-.254-.15l-.22-.768h-1.322l-.219.768c-.029.11-.127.15-.254.15-.202 0-.473-.127-.473-.311 0-.012.006-.035.012-.058l1.114-3.63c.051-.173.265-.254.478-.254s.433.08.485.254l1.114 3.63c.006.023.012.04.012.058 0 .179-.272.311-.473.311Zm2.989-3.543h-.843v3.306c0 .156-.19.237-.375.237s-.375-.081-.375-.237V9.25h-.848c-.15 0-.237-.157-.237-.34 0-.162.075-.336.237-.336h2.44c.162 0 .238.173.238.335 0 .18-.087.34-.237.34Z"/></svg>
-  </a>
+    {{ if .Site.Params.github }}
+    <li>
+      <a href="https://github.com/{{ .Site.Params.github }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><i class="github icon"></i></span>
+        <span>GitHub</span>
+      </a>
+    </li>
+    {{ end }}
 
-  
+    <li>
+      <a href="https://vrchat.com/home/user/usr_281228db-879a-4199-a953-463c1124cc6c" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><svg width="1.5rem" height="1.5rem" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="VRChat"><path d="M22.732 6.767H1.268A1.27 1.27 0 0 0 0 8.035v5.296c0 .7.57 1.268 1.268 1.268h18.594l1.725 2.22c.215.275.443.415.68.415.153 0 .296-.06.403-.167.128-.129.193-.308.193-.536l-.002-1.939A1.27 1.27 0 0 0 24 13.331V8.035c0-.7-.569-1.269-1.268-1.269Zm.8 6.564a.8.8 0 0 1-.8.801h-.34v.031l.004 2.371c0 .155-.05.233-.129.233s-.19-.079-.31-.235l-1.866-2.4H1.268a.8.8 0 0 1-.8-.8V8.064a.8.8 0 0 1 .8-.8h21.464a.8.8 0 0 1 .8.8v5.266ZM4.444 8.573c-.127 0-.225.041-.254.15l-.877 3.129-.883-3.128c-.03-.11-.127-.15-.254-.15-.202 0-.473.126-.473.311 0 .012.005.035.011.058l1.114 3.63c.058.173.265.254.485.254s.433-.08.484-.254l1.109-3.63c.005-.023.011-.04.011-.058 0-.179-.27-.312-.473-.312Zm2.925 2.36c.433-.132.757-.49.757-1.153 0-.918-.612-1.207-1.368-1.207H5.614a.234.234 0 0 0-.242.231v3.752c0 .156.184.237.374.237s.376-.081.376-.237V11.05h.484l.82 1.593c.058.115.156.179.26.179.219 0 .467-.203.467-.393a.155.155 0 0 0-.028-.092l-.756-1.403Zm-.61-.473h-.636V9.231h.635c.375 0 .618.162.618.618s-.242.612-.618.612Zm10.056.826h1.004l-.502-1.772-.502 1.772Zm4.684-3.095H9.366a.8.8 0 0 0-.8.8v3.383a.8.8 0 0 0 .8.8h12.132a.8.8 0 0 0 .8-.8V8.992a.8.8 0 0 0-.8-.801Zm-10.946 3.977c.525 0 .571-.374.589-.617.011-.179.173-.236.369-.236.26 0 .38.075.38.369 0 .698-.57 1.142-1.379 1.142-.727 0-1.327-.357-1.327-1.322v-1.61c0-.963.606-1.322 1.333-1.322.802 0 1.374.427 1.374 1.097 0 .3-.121.37-.375.37-.214 0-.37-.064-.375-.238-.012-.178-.052-.57-.6-.57-.387 0-.606.213-.606.663v1.61c0 .45.219.664.617.664Zm4.703.388c0 .156-.19.237-.375.237s-.375-.081-.375-.237V10.9h-1.299v1.656c0 .156-.19.237-.375.237s-.375-.081-.375-.237V8.804c0-.161.185-.23.375-.23s.375.069.375.23v1.507h1.299V8.804c0-.161.185-.23.375-.23s.375.069.375.23v3.752Zm3.198.236c-.127 0-.225-.04-.254-.15l-.22-.768h-1.322l-.219.768c-.029.11-.127.15-.254.15-.202 0-.473-.127-.473-.311 0-.012.006-.035.012-.058l1.114-3.63c.051-.173.265-.254.478-.254s.433.08.485.254l1.114 3.63c.006.023.012.04.012.058 0 .179-.272.311-.473.311Zm2.989-3.543h-.843v3.306c0 .156-.19.237-.375.237s-.375-.081-.375-.237V9.25h-.848c-.15 0-.237-.157-.237-.34 0-.162.075-.336.237-.336h2.44c.162 0 .238.173.238.335 0 .18-.087.34-.237.34Z"/></svg></span>
+        <span>VRChat</span>
+      </a>
+    </li>
 
-  {{ if .Site.Params.codepen }}
-  <a class="item" href="https://codepen.io/{{ .Site.Params.codepen }}" target="_blank">
-    <i class="{{ .IconSize }} codepen icon" title="Codepen"></i>
-  </a>
-  {{ end }}
+    {{ if .Site.Params.codepen }}
+    <li>
+      <a href="https://codepen.io/{{ .Site.Params.codepen }}" target="_blank" rel="noopener">
+        <span class="dream-link-icon"><i class="codepen icon"></i></span>
+        <span>Codepen</span>
+      </a>
+    </li>
+    {{ end }}
 
-  {{ if (fileExists "data/socials.toml") }}
-  {{ $iconSize := .IconSize }}
-  {{ range .Site.Data.socials.socials }}
-    <a class="item" href="{{ .href }}" target="{{ .target }}">
-      <i class="{{ $iconSize }} {{ .icon }} icon" title="{{ .title }}"></i>
-    </a>
-  {{ end }}
-  {{ end }}
-
-<!--这里是手改的友链-->
-
-  <div class="post-body"> 
-<hr class="xsj_hr xsj_minus">
-  <p class="xsj_paragraph xsj_paragraph_level_0" data-source-line="37" data-source-line-display="true">
-<p><strong>友链</strong></p>
-
-   <div id="links"> 
-    <style>
-    .links-content
-    {
-      	margin-top:1rem;
-      }
-      .link-navigation::after
-      {
-      	content:" ";
-      	display:block;
-      	clear:both;
-      }
-      .card
-      {
-	      max-width:250px;
-	      font-size:1rem;
-      	border-radius:5px;
-	      transition-duration:.15s;
-	      margin-bottom:1rem;
-	      display:flex;
-	      padding:10px 25px;
-      }
-      .card:hover
-      {
-      	transform:scale(1.1);
-      	box-shadow:0 2px 6px 0 rgba(0,0,0,0.12), 0 0 6px 0 rgba(0,0,0,0.04);
-      }
-      .card a
-      {
-      	border:none;
-      }
-      .card .ava
-      {
-      	width:3rem!important;
-        height:3rem!important;
-      	border-radius:4px;
-      	margin:0 1em 0 0 !important;
-      }
-      .card .card-header
-      {
-      	font-style:italic;
-      	overflow:hidden;
-      	width:100%;
-      }
-      .card .card-header a
-      {
-      	font-style:normal;
-      	color:#333;
-      	font-weight:700;
-      	text-decoration:none;
-      }
-      .card .card-header a:hover
-      {
-      	color:#79aeff;
-      	text-decoration:none;
-      }
-      .card .card-header .info
-      {
-      	font-style:normal;
-      	color:#a3a3a3;
-      	font-size:14px;
-      	min-width:0;
-      	text-overflow:ellipsis;
-      	overflow:hidden;
-      	white-space:nowrap;
-      }
-      .card:nth-child(odd)
-      {
-      	float:left;
-      }
-      .card:nth-child(even)
-      {
-      	float:left;
-      }
-     </style> 
-    <div class="links-content"> 
-     <div class="link-navigation"> 
-      <div class="card"> 
-	  <img class="ava" src="https://crisq.top/_vercel/image?url=_astro%2Favatar.oWlCBz2L.png&amp;w=1200&amp;q=100" /> 
-       <div class="card-header"> 
-        <div> 
-         <a href="https://crisq.top/">Cris.Q</a> 
-        </div> 
-        <div class="info">
-         一个保持乐观的记录者
-        </div> 
-       </div> 
-      </div>
-     </div> 
-    </div> 
-   </div> 
-  </div>
-
-
-
-<div class="links-content"> 
-     <div class="link-navigation"> 
-      <div class="card"> 
-	  <img class="ava" src="https://assets.blog.edge.sunnypai.top/%E7%BE%8E%E6%B3%A2%E9%87%8C.webp" />
- 
-       <div class="card-header"> 
-        <div> 
-         <a href="https://www.sunnypai.top">SunnyPai</a> 
-        </div> 
-        <div class="info">
-          天晴了，太阳就会出来的
-		 </div>
-		 </div>
-		 </div>
-		 </div>
-
-<div class="links-content"> 
-     <div class="link-navigation"> 
-      <div class="card"> 
-	  <img class="ava" src="https://blog.yzzi.icu/avatar/avatar.jpg
-" />
- 
-       <div class="card-header"> 
-        <div> 
-         <a href="https://blog.yzzi.icu/">柚柚</a> 
-        </div> 
-        <div class="info">
-          花径不曾缘客扫，蓬门今始为君开。 
-		 </div>
-		 </div>
-		 </div>
-		 </div>
-
-
-<div class="links-content"> 
-     <div class="link-navigation"> 
-      <div class="card"> 
-	  <img class="ava" src="https://gravatar.loli.net/avatar/c917530cb70a2a7ec12b57f523d2ca0c?s=120&r=G&d="/> 
-       <div class="card-header"> 
-        <div> 
-         <a href="https://fspark.me/">FSpark</a> 
-        </div> 
-        <div class="info">
-         「0」が過去で 「1」が未来
-		 </div>
-		 </div>
-		 </div>
-		 </div>
-
-<div class="links-content"> 
-     <div class="link-navigation"> 
-      <div class="card"> 
-	  <img class="ava" src="https://q1.qlogo.cn/g?b=qq&nk=2521857263&s=640"/>
-       <div class="card-header"> 
-        <div> 
-         <a href="https://blog.inuyasha.love/">桜風の狐</a> 
-        </div> 
-        <div class="info">
-         最爱妖梦惹~
-		 </div>
-		 </div>
-		 </div>
-		 </div>
-
-<div class="links-content"> 
-     <div class="link-navigation"> 
-      <div class="card"> 
-	  <img class="ava" src="https://meixu0.cat/avatar.png"/>
-       <div class="card-header"> 
-        <div> 
-         <a href="https://meixu0.cat">美绪澪的Blog</a> 
-        </div> 
-        <div class="info">
-         美绪澪的Blog
-		 </div>
-		 </div>
-		 </div>
-		 </div>
-
-</nav>
+    {{ if (fileExists "data/socials.toml") }}
+    {{ range .Site.Data.socials.socials }}
+    <li>
+      <a href="{{ .href }}" target="{{ .target }}" rel="noopener">
+        <span class="dream-link-icon"><i class="{{ .icon }} icon"></i></span>
+        <span>{{ .title }}</span>
+      </a>
+    </li>
+    {{ end }}
+    {{ end }}
+  </ul>
+</details>

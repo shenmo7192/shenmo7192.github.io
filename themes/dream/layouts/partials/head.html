@@ -70,3 +70,31 @@
   }
   {{ end }}
 </style>
+
+{{ if or .Site.Params.backgroundDark .Site.Params.backgroundImageDark }}
+{{/* 默认深色模式：在首屏绘制前就套用深色背景，避免先闪一下白天的背景 */}}
+<script>
+  ;(function () {
+    try {
+      var stored = window.localStorage.getItem('hugo-theme-dream-is-dark')
+      var dark = stored
+        ? stored === 'y'
+        : {{ if .Site.Params.defaultDark }}true{{ else }}false{{ end }}
+      if (dark) {
+        document.documentElement.classList.add('is-dark-boot')
+      }
+    } catch (e) {}
+  })()
+</script>
+<style>
+  html.is-dark-boot body {
+    {{ if .Site.Params.backgroundDark }}
+    background-color: {{ .Site.Params.backgroundDark }};
+    {{ end }}
+
+    {{ if .Site.Params.backgroundImageDark }}
+    background-image: url({{ .Site.Params.backgroundImageDark }});
+    {{ end }}
+  }
+</style>
+{{ end }}

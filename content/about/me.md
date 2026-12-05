@@ -29,7 +29,7 @@ bilibili:
 <div class="links-content"> 
      <div class="link-navigation"> 
       <div class="card"> 
-	 <img class="ava" src="https://i1.hdslb.com/bfs/face/efa33a8fbf08759e92aebcbd52ce8e45695cc8bb.jpg" /> 
+	 <img class="ava" src="/img/avatar.jpeg" /> 
 	  <div class="card-header"> 
 	   <div> 
 	    <a href="https://space.bilibili.com/151990660">Erotica埃洛提卡</a> 
@@ -47,7 +47,7 @@ bilibili:
 <div class="links-content"> 
      <div class="link-navigation"> 
       <div class="card"> 
-	 <img class="ava" src="https://avatar.cdn.deepin.com/public/avatar/2024/06/25/01-07-30-dbf68ad5.png" /> 
+	 <img class="ava" src="https://avatar.cdn.deepin.com/public/avatar/2026/07/29/12-57-41-205ab8db.png" /> 
        <div class="card-header"> 
         <div> 
          <a href="https://bbs.deepin.org/zh/user/223313">神末shenmo</a> 

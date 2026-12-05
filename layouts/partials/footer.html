@@ -33,5 +33,9 @@
 <script src="{{ "/js/header.js" | relURL }}"></script>
 <script src="{{ "/js/main.js" | relURL }}"></script>
 <script src="{{ "/js/theme.js" | relURL }}"></script>
+<script>
+  // 主题脚本已经按夜间/日间模式设置好 body 的 class，移除首屏防闪烁的临时标记
+  document.documentElement.classList.remove('is-dark-boot')
+</script>
 
 
