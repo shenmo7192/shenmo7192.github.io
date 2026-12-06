@@ -35,7 +35,7 @@ if (screen.width >= 768) {
 		initWidget({
 			waifuPath: live2d_path + "waifu-tips.json",
 			// apiPath: "https://live2d.fghrsh.net/api/",
-			cdnPath: "/live2d_api-master/"
+			cdnPath: "/live2d/"
 			//cdnPath: "https://xiaoshujiang-shenmo.oss-cn-beijing.aliyuncs.com/other-file/live2d_api-master/"
 		});
 	});

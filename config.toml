@@ -19,7 +19,7 @@ enableGitInfo = true
   linkColor = "seagreen"
 
    #dark mode
-   defaultDark = true
+   defaultDark = false
    backgroundDark = "black"
    backgroundImageDark = "/img/background-night.jpg?v=2"
    darkLinkColor = "darkseagreen"
