@@ -19,12 +19,12 @@
 {{ define "js" }}
 
 {{ if .Site.Params.Experimental.jsDate }}
-<script src="https://unpkg.com/luxon@1.26.0"></script>
+<script src="{{ "/external/luxon/1.26.0/luxon.min.js" | relURL }}"></script>
 
 {{ partial "luxon.html" . }}
 {{ end }}
 
-<script src="https://unpkg.com/imagesloaded@4.1.4/imagesloaded.pkgd.min.js"></script>
-<script src="https://unpkg.com/masonry-layout@4.2.2/dist/masonry.pkgd.min.js"></script>
+<script src="{{ "/external/imagesloaded/4.1.4/imagesloaded.pkgd.min.js" | relURL }}"></script>
+<script src="{{ "/external/masonry/4.2.2/masonry.pkgd.min.js" | relURL }}"></script>
 <script src="{{ "/js/grid.js" | relURL }}"></script>
 {{ end }}

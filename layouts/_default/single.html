@@ -20,13 +20,13 @@
 
   <link
     rel="stylesheet"
-    href="https://unpkg.com/@waline/client@v3/dist/waline.css"
+    href="{{ "/external/waline/3.16.3/waline.css" | relURL }}"
   />
 	
 
 
   <script type="module">
-    import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+    import { init } from '{{ "/external/waline/3.16.3/waline.js" | relURL }}';
 
     init({
       el: '#vcomments',
@@ -35,9 +35,9 @@
       comment: true, // 评论数统计
       reaction: false, // 关闭反应
       emoji: [
-      '//unpkg.com/@waline/emojis@1.2.0/weibo',
-      '//unpkg.com/@waline/emojis@1.2.0/bmoji',
-      '//unpkg.com/@waline/emojis@1.2.0/qq',
+      '{{ "/external/waline/emojis/1.2.0/weibo" | relURL }}',
+      '{{ "/external/waline/emojis/1.2.0/bmoji" | relURL }}',
+      '{{ "/external/waline/emojis/1.2.0/qq" | relURL }}',
     ],
     });
   </script>
@@ -189,7 +189,7 @@
 {{ define "js" }}
 
 {{ if .Site.Params.Experimental.jsDate }}
-<script src="https://unpkg.com/luxon@1.26.0"></script>
+<script src="{{ "/external/luxon/1.26.0/luxon.min.js" | relURL }}"></script>
 
 {{ partial "luxon.html" . }}
 {{ end }}
@@ -208,6 +208,6 @@
 {{ partial "highlight.html" . }}
 {{ end }}
 
-<script src="https://unpkg.com/html2canvas@1.0.0-rc.1"></script>
+<script src="{{ "/external/html2canvas/1.0.0-rc.1/html2canvas.min.js" | relURL }}"></script>
 <script src="{{ "/js/post.js" | relURL }}" defer></script>
 {{ end }}

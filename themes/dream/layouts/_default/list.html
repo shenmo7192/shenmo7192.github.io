@@ -27,7 +27,7 @@
 {{ define "js" }}
 
 {{ if .Site.Params.Experimental.jsDate }}
-<script src="https://unpkg.com/luxon@1.26.0"></script>
+<script src="{{ "/external/luxon/1.26.0/luxon.min.js" | relURL }}"></script>
 
 {{ partial "luxon.html" . }}
 {{ end }}

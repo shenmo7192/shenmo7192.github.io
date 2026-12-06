@@ -148,7 +148,7 @@
 {{ define "js" }}
 
 {{ if .Site.Params.Experimental.jsDate }}
-<script src="https://unpkg.com/luxon@1.26.0"></script>
+<script src="{{ "/external/luxon/1.26.0/luxon.min.js" | relURL }}"></script>
 
 {{ partial "luxon.html" . }}
 {{ end }}
@@ -167,6 +167,6 @@
 {{ partial "highlight.html" . }}
 {{ end }}
 
-<script src="https://unpkg.com/html2canvas@1.0.0-rc.1"></script>
+<script src="{{ "/external/html2canvas/1.0.0-rc.1/html2canvas.min.js" | relURL }}"></script>
 <script src="{{ "/js/post.js" | relURL }}" defer></script>
 {{ end }}

@@ -81,9 +81,9 @@ enableGitInfo = true
 
 
 enableRobotsTXT = true
-#原本的font awesome的css是https://cdn.bootcdn.net/ajax/libs/font-awesome/5.15.3/css/all.min.css
+# font awesome、语义 UI 等前端依赖均已自托管到 /external/ 下
    [params.advanced]
-     customCSS = ["https://cdn.bootcdn.net/ajax/libs/font-awesome/5.15.3/css/all.min.css","css/amber-icon.css","css/dream-links.css"]
+     customCSS = ["external/font-awesome/5.15.3/css/all.min.css","css/amber-icon.css","css/dream-links.css"]
      customJSBefore = []
      customJS = ["//blog.shenmo.tech/external/live2d-widget-left-and-right/autoload.js"]
 
