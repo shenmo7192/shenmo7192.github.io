@@ -71,7 +71,7 @@ bilibili:
          <a href="https://bbs.deepin.org/zh/user/223313">神末shenmo</a> 
         </div> 
         <div class="info">
-         shenmo@EroTiCA-Valkyrie:~_
+         shenmo@EroTiCA-Valkyrie:~$_
 		 </div>
 		 </div>
 		 </div>
