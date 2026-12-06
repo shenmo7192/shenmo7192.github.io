@@ -140,9 +140,9 @@ bilibili:
       	color:#a3a3a3;
       	font-size:14px;
       	min-width:0;
-      	text-overflow:ellipsis;
-      	overflow:hidden;
-      	white-space:nowrap;
+      	overflow-wrap:anywhere;
+      	white-space:normal;
+      	line-height:1.35;
       }
       .card:nth-child(odd)
       {
