@@ -71,7 +71,7 @@ bilibili:
          <a href="https://bbs.deepin.org/zh/user/223313">神末shenmo</a> 
         </div> 
         <div class="info">
-         shenmo@EroTiCA-Valkyrie:~$_
+         为世界上所有的美好而战
 		 </div>
 		 </div>
 		 </div>
@@ -140,9 +140,9 @@ bilibili:
       	color:#a3a3a3;
       	font-size:14px;
       	min-width:0;
-      	overflow-wrap:anywhere;
-      	white-space:normal;
-      	line-height:1.35;
+      	text-overflow:ellipsis;
+      	overflow:hidden;
+      	white-space:nowrap;
       }
       .card:nth-child(odd)
       {
