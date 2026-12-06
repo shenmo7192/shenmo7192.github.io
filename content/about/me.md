@@ -68,10 +68,10 @@ bilibili:
 	 <img class="ava" src="https://avatar.cdn.deepin.com/public/avatar/2026/07/29/12-57-41-205ab8db.png" /> 
        <div class="card-header"> 
         <div> 
-         <a href="https://bbs.deepin.org/zh/user/223313">EroTiCA 埃洛提卡</a> 
+         <a href="https://bbs.deepin.org/zh/user/223313">神末shenmo</a> 
         </div> 
         <div class="info">
-         为世界上所有的美好而战
+         shenmo@EroTiCA-Valkyrie:~_
 		 </div>
 		 </div>
 		 </div>
