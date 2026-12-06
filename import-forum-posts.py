@@ -16,6 +16,7 @@ Deepin 论坛帖子导入工具
     脚本会自动识别 content/post/ 目录下的现有文章，并跳过已存在的标题。
 """
 
+import base64
 import json
 import os
 import re
@@ -129,6 +130,39 @@ def html_to_md(html):
         return re.sub(r'<[^>]+>', '', html)
 
 
+def normalize_markdown_links(md):
+    """把论坛 Markdown 里的站内相对链接补成完整地址。"""
+    md = re.sub(r'\]\(user/(\d+)\)', r'](https://bbs.deepin.org.cn/user/\1)', md)
+    md = re.sub(r'\]\(post/(\d+)\)', r'](https://bbs.deepin.org.cn/post/\1)', md)
+
+    def assets_repl(m):
+        path = m.group(1).replace('[', '%5B').replace(']', '%5D')
+        return '](https://bbs.deepin.org.cn/assets/' + path + ')'
+
+    md = re.sub(r'\]\(assets/([^)]+)\)', assets_repl, md)
+    return md
+
+
+def extract_vditor_markdown(message_html):
+    """论坛使用 Vditor，原始 Markdown 以 base64 存在 data-value 属性中。
+
+    优先使用它而不是把渲染后的 HTML 再转回 Markdown，能保留表格、列表、
+    代码块和附件链接等格式。
+    """
+    if not message_html:
+        return None
+    match = re.search(r'data-value="([^"]+)"', message_html)
+    if not match:
+        return None
+    try:
+        md = base64.b64decode(match.group(1)).decode('utf-8')
+    except Exception:
+        return None
+    if not md.strip():
+        return None
+    return normalize_markdown_links(md)
+
+
 def fetch_url(url):
     req = urllib.request.Request(url, headers={
         'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36'
@@ -223,7 +257,9 @@ def main():
             thread_data = info.get('data', {})
             post_data = thread_data.get('post', {})
             message_html = post_data.get('message', '')
-            md_content = html_to_md(message_html)
+            md_content = extract_vditor_markdown(message_html)
+            if not md_content:
+                md_content = html_to_md(message_html)
 
             dt = datetime.fromisoformat(created_at.replace('Z', '+00:00'))
             dt_8 = dt.astimezone(tz_8)
@@ -248,12 +284,13 @@ def main():
                 line = line.strip()
                 if not line:
                     continue
-                if line.startswith('![') or line.startswith('```') or line.startswith('---'):
-                    continue
-                if line.startswith('<') and line.endswith('>'):
+                if line.startswith(('![', '```', '---', '<', '#', '|', '>')):
                     continue
                 if line.startswith('http'):
                     continue
+                line = re.sub(r'^[-*+]\s+', '', line)
+                line = re.sub(r'^\d+\.\s+', '', line)
+                line = line.replace('**', '').replace('`', '')
                 summary = line[:120] + ('...' if len(line) > 120 else '')
                 break
             frontmatter = f"""---
