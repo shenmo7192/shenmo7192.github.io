@@ -1,6 +1,6 @@
 ---
 title: Apt卸载残留的清理
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

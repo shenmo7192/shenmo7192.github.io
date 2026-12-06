@@ -1,6 +1,6 @@
 ---
 title: 星火微信原生Linux2.1.2-2版
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 lastmod:
 # authorlink: https://author.site

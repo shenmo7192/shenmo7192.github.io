@@ -2,7 +2,7 @@
 title: 在深度文管的较上端加入菜单项和在文管首页添加desktop
 date: 2021-12-21T18:51:40+08:00
 lastmod: 2021-12-21T18:51:40+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://gitee.com/shenmo7192/shenmo-map-bed/raw/master/小书匠/1640084035324.png

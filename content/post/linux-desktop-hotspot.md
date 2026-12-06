@@ -2,7 +2,7 @@
 title: 通过热区唤出侧边栏的折腾实践
 date: 2021-10-08T12:29:20+08:00
 lastmod: 2021-10-08T12:29:20+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://z3.ax1x.com/2021/10/02/4bdqJK.gif

@@ -1,6 +1,6 @@
 ---
 title: Spark Dwine Helper组件之set-dwine-scale
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

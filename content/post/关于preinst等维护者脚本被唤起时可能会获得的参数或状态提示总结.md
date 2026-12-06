@@ -1,6 +1,6 @@
 ---
 title: 关于preinst等维护者脚本被唤起时可能会获得的参数或状态提示总结
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

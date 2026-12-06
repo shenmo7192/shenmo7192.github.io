@@ -2,7 +2,7 @@
 title: 360压缩去升级版 星火dstore patch
 date: 2021-12-02T17:12:07+08:00
 lastmod: 2021-12-02T17:12:07+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: 

@@ -2,7 +2,7 @@
 title: 解决hugo无法使用git提交时间作为更新时间
 date: 2022-03-04T11:04:56+08:00
 lastmod: 2022-03-04T11:04:56+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

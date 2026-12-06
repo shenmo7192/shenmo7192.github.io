@@ -1,6 +1,6 @@
 ---
 title: 禁止kwin的自动关闭3D窗管的方法
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

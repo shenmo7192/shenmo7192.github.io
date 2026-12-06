@@ -1,6 +1,6 @@
 ---
 title: Deepin Wine6的run_v4脚本探索——更新系统
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

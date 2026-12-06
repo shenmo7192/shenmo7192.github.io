@@ -2,7 +2,7 @@
 title: 继续美化blog  友链
 date: 2021-10-10T20:35:46+08:00
 lastmod: 2021-10-10T20:35:46+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://gitee.com/shenmo7192/shenmo-map-bed/raw/master/小书匠/1633871642677.png

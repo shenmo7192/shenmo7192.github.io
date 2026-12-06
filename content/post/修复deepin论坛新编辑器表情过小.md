@@ -2,7 +2,7 @@
 title: 修复deepin论坛新编辑器表情过小
 date: 2021-11-02T21:12:40+08:00
 lastmod: 2021-11-02T21:12:40+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://storage.deepin.org/thread/202111011923273518_%E6%B7%B1%E5%BA%A6%E6%88%AA%E5%9B%BE_%E9%80%89%E6%8B%A9%E5%8C%BA%E5%9F%9F_20211101192310.png

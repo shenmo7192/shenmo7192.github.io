@@ -1,6 +1,6 @@
 ---
 title: Ccc App Manager 查看包信息，可在线或离线提取安装包
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

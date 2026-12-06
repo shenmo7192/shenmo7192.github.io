@@ -2,7 +2,7 @@
 title: 开始折腾Valine美化第二期
 date: 2021-10-09T12:01:32+08:00
 lastmod: 2021-10-09T12:01:32+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://images3.freesion.com/535/5d/5ddf6d8f1f0a571bac9cded203accd07.png

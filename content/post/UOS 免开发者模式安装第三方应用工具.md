@@ -2,7 +2,7 @@
 title: UOS 免开发者模式安装第三方应用工具（UOS安装应用）
 date: 2021-11-23T15:21:08+08:00
 lastmod: 2021-11-23T15:21:08+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

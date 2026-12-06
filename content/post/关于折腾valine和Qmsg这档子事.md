@@ -2,7 +2,7 @@
 title: 关于折腾Hugo和Valine和Qmsg这档子事
 date: 2021-10-08T21:49:34+08:00
 lastmod: 2021-10-08T21:49:34+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://valine.js.org/images/valine.png

@@ -2,7 +2,7 @@
 title: Dpk链接解析补丁：适用于深度商店的spk链接
 date: 2022-02-28T22:08:19+08:00
 lastmod: 2022-02-28T22:08:19+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

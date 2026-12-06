@@ -1,6 +1,6 @@
 ---
 title: Deepin Wine6的kill.sh脚本探索——可清理残留进程的辅助脚本
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

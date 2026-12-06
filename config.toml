@@ -1,7 +1,7 @@
 baseurl = "https://blog.shenmo.tech"
 languageCode = "en"
 defaultContentLanguage = "zh"
-title = "shenmo的世界"
+title = "埃洛提卡领域 EroTiCA Domain"
 theme = "dream"
 
  copyright = "本博客所有文章使用《知识共享 署名-非商业性使用-相同方式共享 4.0》(CC-BY-NC-SA-4.0)协议"
@@ -26,11 +26,11 @@ enableGitInfo = true
    darkNav = true
    dark404 = true
 
-  author = "shenmo"
-  description = "shenmo的世界：是用来记录生活，记录折腾历程，还有些杂七杂八的随感的地方"
+  author = "EroTiCA 埃洛提卡"
+  description = "埃洛提卡领域 EroTiCA Domain：是用来记录生活，记录折腾历程，还有些杂七杂八的随感的地方"
   avatar = "/img/avatar.jpeg"
-  headerTitle = "shenmo"
-  motto = "追求源于热爱"
+  headerTitle = "埃洛提卡领域 EroTiCA Domain"
+  motto = "EroTiCA 埃洛提卡 · 追求源于热爱"
   # maxTags = 5
   # categoriesLimitInHeader = 6 # deprecated
   # headerBottomText = "???????" # deprecated
@@ -59,7 +59,7 @@ enableGitInfo = true
 
   siteStartYear = 2019
 
-   favicon = "/favicon.ico"
+   favicon = "/favicon.ico?v=2"
 
    highlightjs = true
    highlightjsCDN = "//blog.shenmo.tech/external/cdn-release/build/highlight.min.js"

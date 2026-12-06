@@ -2,7 +2,7 @@
 title: Lantern Rite of Teyvat
 date: 2022-02-02T21:59:39+08:00
 lastmod: 2022-02-02T21:59:39+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://xiaoshujiang-shenmo.oss-accelerate.aliyuncs.com/小书匠/liyue_amber_01.png

@@ -1,6 +1,6 @@
 ---
 title: repack-zstd：自动把.zstd的deb包转换成UOS/deepin能识别的.xz deb包
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

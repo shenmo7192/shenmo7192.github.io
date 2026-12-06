@@ -2,7 +2,7 @@
 title: 关于Valine Admin的后续+最近的想法
 date: 2021-10-11T21:24:47+08:00
 lastmod: 2021-10-11T21:24:47+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

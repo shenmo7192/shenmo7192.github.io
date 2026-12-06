@@ -2,7 +2,7 @@
 title: Bash中case的用法
 date: 2022-02-27T22:43:21+08:00
 lastmod: 2022-02-27T22:43:21+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # cover: /img/Icey-view.png

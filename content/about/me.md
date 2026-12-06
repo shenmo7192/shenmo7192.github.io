@@ -24,6 +24,24 @@ draft: false
 		 
 
 
+GXDE OS
+
+<div class="links-content"> 
+     <div class="link-navigation"> 
+      <div class="card"> 
+	 <img class="ava" src="/img/gxde-os.png" /> 
+       <div class="card-header"> 
+        <div> 
+         <a href="https://github.com/GXDE-OS">GXDE OS</a> 
+        </div> 
+        <div class="info">
+         基于 Debian 的发行版
+		 </div>
+		 </div>
+		 </div>
+		 </div>
+
+
 bilibili:
 
 <div class="links-content"> 
@@ -32,7 +50,7 @@ bilibili:
 	 <img class="ava" src="/img/avatar.jpeg" /> 
 	  <div class="card-header"> 
 	   <div> 
-	    <a href="https://space.bilibili.com/151990660">Erotica埃洛提卡</a> 
+	    <a href="https://space.bilibili.com/151990660">EroTiCA 埃洛提卡</a> 
         </div> 
         <div class="info">
          风说，可以飞了
@@ -50,7 +68,7 @@ bilibili:
 	 <img class="ava" src="https://avatar.cdn.deepin.com/public/avatar/2026/07/29/12-57-41-205ab8db.png" /> 
        <div class="card-header"> 
         <div> 
-         <a href="https://bbs.deepin.org/zh/user/223313">神末shenmo</a> 
+         <a href="https://bbs.deepin.org/zh/user/223313">EroTiCA 埃洛提卡</a> 
         </div> 
         <div class="info">
          为世界上所有的美好而战

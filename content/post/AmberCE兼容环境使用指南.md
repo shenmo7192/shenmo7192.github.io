@@ -1,7 +1,7 @@
 ---
 title: AmberCE兼容环境使用指南
 date: 2025-02-03T19:46:35+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 # images:

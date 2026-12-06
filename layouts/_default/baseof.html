@@ -64,9 +64,9 @@ var _hmt = _hmt || [];
 
 <div class="blur-background">	
               {{ if .Site.Params.siteStartYear }}
-              <p>© {{ if eq now.Year .Site.Params.siteStartYear }}{{ now.Year }}{{ else }}{{ .Site.Params.siteStartYear }} - {{ now.Year }}{{ end }} {{ .Site.Title }}</p>
+              <p>© {{ if eq now.Year .Site.Params.siteStartYear }}{{ now.Year }}{{ else }}{{ .Site.Params.siteStartYear }} - {{ now.Year }}{{ end }} {{ .Site.Params.author }} · {{ .Site.Title }}</p>
               {{ else }}
-              <p>© {{ now.Year }} {{ .Site.Title }}</p>
+              <p>© {{ now.Year }} {{ .Site.Params.author }} · {{ .Site.Title }}</p>
               {{ end }}
    
 

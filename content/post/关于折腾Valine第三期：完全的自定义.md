@@ -2,7 +2,7 @@
 title: 关于折腾Valine第三期：完全的自定义
 date: 2021-10-10T16:06:14+08:00
 lastmod: 2021-10-10T16:06:14+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://gitee.com/shenmo7192/shenmo-map-bed/raw/master/小书匠/1633853103267.png

@@ -2,7 +2,7 @@
 title: 发现deepin登陆壁纸寻找逻辑&/proc里面映射的主目录
 date: 2021-11-11T00:47:27+08:00
 lastmod: 2021-11-11T00:47:27+08:00
-author: shenmo
+author: "EroTiCA 埃洛提卡"
 avatar: /img/avatar.jpeg
 # authorlink: https://author.site
 cover: https://gitee.com/shenmo7192/shenmo-map-bed/raw/master/小书匠/1636563073612.png
